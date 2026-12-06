@@ -1,0 +1,20 @@
+---
+title: "Nano in States"
+body-classes: conference-home
+---
+
+Nano in States is a conference on nanosyntax and related approaches to the fine-grained structure of language. The conference will take place at the University of Maryland, College Park.
+
+We welcome work that is nano in spirit from any theoretical framework. We encourage contributors to make the connection to nanosyntax explicit. See the [Call for Papers](call-for-papers.qmd) for submission guidelines.
+
+## Invited Speaker
+
+To be announced.
+
+The program, room location, and registration details are in the works.
+
+## Organizers
+
+- Utku Türk (University of Maryland), <utkuturk@umd.edu>
+- Daniar Kasenov (New York University), <dk4981@nyu.edu>
+- Ömer Tabak (Harvard University), <omertabak@fas.harvard.edu>

@@ -1,0 +1,20 @@
+---
+title: "Call for Papers"
+---
+
+We invite abstracts for Nano in States at the University of Maryland, College Park. We welcome work that is nano in spirit from any theoretical framework. Please explain how your work connects to nanosyntax in your abstract.
+
+## Abstract guidelines
+
+- Abstracts must be no longer than two pages, including data, references, and diagrams.
+- Use A4 or US Letter paper (8.5 × 11 inches), with one-inch margins and a font size of at least 11 points.
+- Limit each page to 50 lines of text.
+- Anonymize the abstract by removing author names, affiliations, and other identifying information.
+- Each author may submit up to two abstracts. If an author submits two, at least one must be co-authored.
+- Only electronic submissions in PDF format will be accepted.
+
+## How to submit
+
+Abstracts will be submitted through [OpenReview](https://openreview.net/). The conference submission link will be posted here when submissions open.
+
+See [Important Dates](#important-dates) for submission deadlines.

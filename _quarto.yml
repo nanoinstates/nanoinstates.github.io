@@ -1,0 +1,39 @@
+project:
+  type: website
+
+website:
+  title: "Nano in States"
+  navbar:
+    pinned: true
+    left:
+      - href: index.qmd
+        text: Home
+      - href: call-for-papers.qmd
+        text: Call for Papers
+      - text: Program
+      - text: Venue
+      - text: Registration
+  sidebar:
+    style: docked
+    pinned: true
+    contents: []
+    header: |
+      <aside class="conference-dates" aria-labelledby="important-dates">
+        <h2 id="important-dates">Important Dates</h2>
+        <dl>
+          <dt>Call for papers</dt>
+          <dd>To be announced</dd>
+          <dt>Abstract submission deadline</dt>
+          <dd>To be announced</dd>
+          <dt>Notification of acceptance</dt>
+          <dd>To be announced</dd>
+          <dt>Conference</dt>
+          <dd>To be announced</dd>
+        </dl>
+      </aside>
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false

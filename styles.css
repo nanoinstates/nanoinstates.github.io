@@ -1,0 +1,171 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:opsz,wght@8..60,600&display=swap");
+
+body {
+  font-family: "Source Sans 3", system-ui, sans-serif;
+}
+
+#quarto-header .navbar-brand,
+main h1,
+main h2 {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 600;
+}
+
+main h1.title {
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  line-height: 1.1;
+}
+
+#quarto-header .navbar-brand,
+.conference-home h1.title {
+  display: flex;
+  align-items: center;
+}
+
+#quarto-header .navbar-brand {
+  gap: 0.55em;
+}
+
+#quarto-header .navbar-brand::before,
+.conference-home h1.title::before {
+  --mark-stroke: 2px;
+  content: "";
+  flex: none;
+  width: 0.9em;
+  height: 0.65em;
+  background:
+    linear-gradient(currentColor, currentColor) left top / 100% var(--mark-stroke) no-repeat,
+    linear-gradient(currentColor, currentColor) left 33% / 45% var(--mark-stroke) no-repeat,
+    linear-gradient(currentColor, currentColor) 55% 67% / 50% var(--mark-stroke) no-repeat,
+    linear-gradient(currentColor, currentColor) right bottom / 28% var(--mark-stroke) no-repeat;
+}
+
+.conference-home h1.title {
+  gap: 0.28em;
+}
+
+.conference-home h1.title::before {
+  --mark-stroke: 0.065em;
+  color: #224568;
+}
+
+#quarto-header .quarto-secondary-nav {
+  display: none;
+}
+
+#quarto-content > #quarto-sidebar {
+  display: block;
+  position: sticky;
+  top: 3.75rem;
+  scroll-margin-top: 4.5rem;
+  z-index: 2;
+  align-self: start;
+  justify-self: start;
+  width: 14rem;
+  max-height: calc(100dvh - 3.75rem);
+  padding-inline: 1.75rem 0.875rem;
+}
+
+#quarto-sidebar .quarto-sidebar-header,
+#quarto-sidebar .sidebar-header-item {
+  display: block;
+}
+
+#quarto-sidebar .quarto-sidebar-header {
+  padding-inline: 0;
+}
+
+.conference-dates {
+  font-size: 0.925rem;
+}
+
+.conference-dates h2 {
+  margin: 0 0 0.65rem;
+  padding: 0;
+  border: 0;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  scroll-margin-top: 4.5rem;
+}
+
+.conference-dates dl {
+  margin: 0;
+}
+
+.conference-dates dd {
+  margin: 0 0 0.65rem;
+  color: var(--bs-secondary-color);
+}
+
+.conference-dates dd:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 991px) {
+  #quarto-content {
+    display: block;
+  }
+
+  #quarto-content > #quarto-sidebar {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    margin-inline: 0;
+    padding: 0.5rem 1.5rem;
+    border-right: 0 !important;
+  }
+
+  #quarto-sidebar .quarto-sidebar-header {
+    padding: 0;
+  }
+
+  #quarto-content > main {
+    padding: 1.25rem 1.5rem;
+  }
+
+  .conference-dates {
+    font-size: 0.875rem;
+  }
+
+  .conference-dates dl {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.15rem 0.75rem;
+  }
+
+  .conference-dates dd {
+    margin: 0;
+    text-align: right;
+  }
+}
+
+#quarto-header .navbar-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#quarto-header .navbar-brand-container {
+  order: 0;
+}
+
+#quarto-header .navbar-toggler {
+  order: 5;
+}
+
+#quarto-header .navbar-nav span.nav-link {
+  font-style: italic;
+  text-decoration: line-through;
+}
+
+#quarto-header .navbar-collapse {
+  text-align: center;
+}
+
+@media (min-width: 992px) {
+  #quarto-header .navbar-collapse {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
